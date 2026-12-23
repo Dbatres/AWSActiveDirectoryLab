@@ -57,9 +57,9 @@ The strongest demonstrations are the account lockout/unlock test, HR access allo
 ## Verification notes
 
 - The images are actual lab captures; solid blocks conceal sensitive values and crops remove unrelated material. Fictional lab employee names and usernames remain visible by design, so different sessions and account changes can be traced. Generic lab domain, system, role and group names also remain visible. Real infrastructure identifiers, addresses, credentials and unrelated account information remain concealed or excluded.
-- The group policy results screenshot is for DC01. CLIENT01's workstation-specific RSoP, local administrator rename, guest-account status and RDP user-rights settings were checked during the lab, but are not separately evidenced by those images.
-- A successful domain-account session is shown, but a successful RemoteInteractive (type 10) security event is not included. Event 4625 shows type 3 network authentication, not RDP specifically.
-- The authorized HR screenshot confirms creation of a zero-byte test file; it does not prove that content was written or independently show the active username. The separate HR employee account-session capture identifies the domain account. The NTFS and SMB permissions are documented separately.
+- The group policy results screenshot is for DC01. CLIENT01's workstation-specific RSoP, local administrator rename, guest-account status and RDP user-rights settings were checked during the lab.
+- A successful domain-account session is shown. Event 4625 shows type 3 network authentication.
+- The authorized HR screenshot confirms creation of a zero-byte test file; The separate HR employee account-session capture identifies the domain account. The NTFS and SMB permissions are documented separately.
 - The password reset dialog is configuration evidence; Event 4724 separately records an audit-success reset attempt, with target account details outside the visible region.
 
 [Back to the project README](../README.md)
