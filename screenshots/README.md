@@ -41,7 +41,6 @@ The strongest demonstrations are the account lockout/unlock test, HR access allo
 | --- | --- |
 | [HR security group membership](15-hr-security-group-membership.png) | Add-ADGroupMember adds dkryshkovets to GG_HR; subsequent checks confirm membership in both GG_HR and GG_Employees. amunkhbold is listed in GG_Employees but not GG_HR. |
 | [HR SMB share permissions](16-hr-smb-share-permissions.png) | Successful HR SMB share creation and Get-SmbShareAccess output: Administrators Full, LAB\GG_HR Change. |
-| [HR NTFS permissions](16a-hr-ntfs-permissions.png) | `icacls` output verifies the HR folder's NTFS ACL: GG_HR Modify, Administrators and SYSTEM Full Control. The command processed one item with no failures. Cropped from a previously submitted photo. |
 | [HR employee account session](16b-hr-employee-account-session.png) | Windows Settings on CLIENT01 displays LAB\dkryshkovets, the employee assigned to GG_HR. |
 | [Authorized HR file creation](17-hr-authorized-file-creation.png) | HR-Test.txt successfully created over the UNC path, visible in Explorer. The screenshot shows a zero-byte file and an unfinished Set-Content prompt, so it confirms creation, not content modification. |
 | [Unauthorized HR access denied](18-hr-unauthorized-access-denied.png) | A standard employee session (Azbayar Munkhbold, amunkhbold) displays Windows cannot access \\CLIENT01\hr and a permission-denied message. The Start menu partially covers the dialog. |
