@@ -70,3 +70,7 @@ Identity and Access Management | AWS |
 PowerShell | Network Troubleshooting |
 Group Policy | RBAC | Security Event Analysis
 
+## Project Evidence
+
+[View lab screenshots and verification results](screenshots/README.md)
+
