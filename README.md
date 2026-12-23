@@ -15,6 +15,7 @@ Built a cloud-hosted Active Directory environment in AWS to simulate enterprise 
 - Windows Event Viewer
 
 ## Lab Architecture
+![AWS Active Directory Architecture](diagrams/AWS-AD-Architecture.drawio.png)
 
 | Machine | Role |
 |---|---|
